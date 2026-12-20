@@ -1,78 +1,56 @@
-# 👋 Hi, I'm Kashyap Bhesdadia
+<h1 align="center">Kashyap Bhesdadia</h1>
 
-💻 Passionate about JavaScript, React, Full-Stack Development and Open Source.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=22&duration=3500&pause=1200&color=B08D57&center=true&vCenter=true&width=520&lines=Full-Stack+Development;Open-Source+Contributor;M.Sc.+Student+at+FAU+Erlangen-N%C3%BCrnberg" alt="Full-Stack Development · Open-Source Contributor · M.Sc. Student at FAU" />
+</p>
 
-🌱 Currently improving my web development skills and contributing to open-source projects.
-
-## 🎓 Education
-
-### 🇩🇪 Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU)
-**M.Sc. in International Information Systems**  
-October 2026 – Present | Germany
-
-### 🇮🇳 Dharmsinh Desai University (DDU)
-**B.Tech. in Information Technology**  
-September 2022 – May 2026 | India
-
-## 🌐 Socials
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kashyap-bhesdadia-65b7ab277/)
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/kashyap1710)
-
-## 💻 Tech Stack
-
-### Frontend
-
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
-
-### Backend, Database & Cloud
-
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
-![Appwrite](https://img.shields.io/badge/Appwrite-%23FD366E.svg?style=for-the-badge&logo=appwrite&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-
-### Developer Tools
-
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-## 🌱 Currently Learning
-
-- Advanced JavaScript
-- React and Next.js
-- Node.js and Express.js
-- Full-Stack Development
-- Open-Source Contribution
-
-## 🏆 Certifications
-
-- AWS Academy Graduate – AWS Academy Cloud Foundations
-
-## 📊 GitHub Stats
-
-![](https://github-readme-stats.vercel.app/api?username=kashyapbhesdadia&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
-
-![](https://github-readme-streak-stats.herokuapp.com/?user=kashyapbhesdadia&theme=dark&hide_border=false)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=kashyapbhesdadia&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🔝 Top Contributed Repositories
-
-![](https://github-contributor-stats.vercel.app/api?username=kashyapbhesdadia&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
-## ✍️ Random Dev Quote
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<p align="center">
+  <a href="https://www.linkedin.com/in/kashyap-bhesdadia-65b7ab277/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="https://discord.gg/kashyap1710">Discord</a>
+</p>
 
 ---
 
-[![](https://visitcount.itsvg.in/api?id=kashyapbhesdadia&icon=0&color=0)](https://visitcount.itsvg.in)
+### About
+
+I'm passionate about **JavaScript**, **React**, **full-stack development** and **open source**.
+I'm currently improving my web development skills and contributing to open-source projects such as [Oppia](https://github.com/oppia/oppia).
+
+### Education
+
+| Degree | Institution | Period |
+| :-- | :-- | :-- |
+| **M.Sc.** International Information Systems | Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU), Germany | Oct 2026 – Present |
+| **B.Tech.** Information Technology | Dharmsinh Desai University (DDU), India | Sep 2022 – May 2026 |
+
+### Tech Stack
+
+| Area | Tools |
+| :-- | :-- |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite" alt="HTML, CSS, JavaScript, React, React Native, Tailwind CSS, Vite" /> |
+| **Backend, Database & Cloud** | <img src="https://skillicons.dev/icons?i=java,spring,appwrite,mysql,aws" alt="Java, Spring, Appwrite, MySQL, AWS" /> |
+| **Developer Tools** | <img src="https://skillicons.dev/icons?i=git,github,postman" alt="Git, GitHub, Postman" /> |
+
+### Currently Learning
+
+Advanced JavaScript · React & Next.js · Node.js & Express.js · Full-Stack Development · Open-Source Contribution
+
+### Certifications
+
+- **AWS Academy Graduate** – AWS Academy Cloud Foundations
+
+### GitHub Activity
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kashyapbhesdadia&show_icons=true&hide_rank=true&custom_title=GitHub%20Stats&hide_border=true&bg_color=00000000&title_color=B08D57&icon_color=B08D57&text_color=8B949E" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kashyapbhesdadia&layout=compact&hide_border=true&bg_color=00000000&title_color=B08D57&text_color=8B949E" alt="Most used languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=kashyapbhesdadia&hide_border=true&background=00000000&ring=B08D57&fire=B08D57&currStreakLabel=B08D57&currStreakNum=8B949E&sideNums=8B949E&sideLabels=8B949E&dates=8B949E&stroke=8B949E" alt="GitHub streak" />
+</p>
+
+---
+
+<p align="center"><em>Thanks for stopping by.</em></p>
