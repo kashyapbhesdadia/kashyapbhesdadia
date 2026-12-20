@@ -15,7 +15,7 @@
 ### About
 
 I'm passionate about **JavaScript**, **React**, **full-stack development** and **open source**.
-I'm currently improving my web development skills and contributing to open-source projects such as [Oppia](https://github.com/oppia/oppia).
+I'm currently improving my web development skills and contributing to open-source projects.
 
 ### Education
 
@@ -52,5 +52,9 @@ Advanced JavaScript · React & Next.js · Node.js & Express.js · Full-Stack Dev
 </p>
 
 ---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=kashyapbhesdadia&label=Profile%20Views&color=B08D57&style=flat-square" alt="Profile views" />
+</p>
 
 <p align="center"><em>Thanks for stopping by.</em></p>
