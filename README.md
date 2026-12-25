@@ -5,6 +5,8 @@
 </p>
 
 <p align="center">
+  <a href="https://kashyapbhesdadia.github.io"><b>Portfolio</b></a>
+  &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/kashyap-bhesdadia-65b7ab277/">LinkedIn</a>
   &nbsp;·&nbsp;
   <a href="https://discord.gg/kashyap1710">Discord</a>
@@ -16,6 +18,8 @@
 
 I'm passionate about **JavaScript**, **React**, **full-stack development** and **open source**.
 I'm currently improving my web development skills and contributing to open-source projects.
+
+See my projects and resume at **[kashyapbhesdadia.github.io](https://kashyapbhesdadia.github.io)**.
 
 ### Education
 
