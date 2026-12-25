@@ -33,7 +33,7 @@ See my projects and resume at **[kashyapbhesdadia.github.io](https://kashyapbhes
 | Area | Tools |
 | :-- | :-- |
 | **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite" alt="HTML, CSS, JavaScript, React, React Native, Tailwind CSS, Vite" /> |
-| **Backend, Database & Cloud** | <img src="https://skillicons.dev/icons?i=java,spring,appwrite,mysql,aws" alt="Java, Spring, Appwrite, MySQL, AWS" /> |
+| **Backend, Database & Cloud** | <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,java,spring,appwrite,mysql,aws" alt="Node.js, Express, PostgreSQL, Java, Spring, Appwrite, MySQL, AWS" /> |
 | **Developer Tools** | <img src="https://skillicons.dev/icons?i=git,github,postman" alt="Git, GitHub, Postman" /> |
 
 ### Currently Learning
