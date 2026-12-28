@@ -5,21 +5,19 @@
 </p>
 
 <p align="center">
-  <a href="https://kashyapbhesdadia.github.io"><b>Portfolio</b></a>
-  &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/kashyap-bhesdadia-65b7ab277/">LinkedIn</a>
   &nbsp;·&nbsp;
   <a href="https://discord.gg/kashyap1710">Discord</a>
+  <br/><br/>
+  See my projects and resume at <strong><a href="https://kashyapbhesdadia.github.io">Portfolio</a></strong>.
 </p>
-
----
 
 ### About
 
 I'm passionate about **JavaScript**, **React**, **full-stack development** and **open source**.
 I'm currently improving my web development skills and contributing to open-source projects.
 
-See my projects and resume at **[kashyapbhesdadia.github.io](https://kashyapbhesdadia.github.io)**.
+
 
 ### Education
 
@@ -40,16 +38,9 @@ See my projects and resume at **[kashyapbhesdadia.github.io](https://kashyapbhes
 
 Advanced JavaScript · React & Next.js · Node.js & Express.js · Full-Stack Development · Open-Source Contribution
 
-### Certifications
-
-- **AWS Academy Graduate** – AWS Academy Cloud Foundations
 
 ### GitHub Activity
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kashyapbhesdadia&show_icons=true&hide_rank=true&custom_title=GitHub%20Stats&hide_border=true&bg_color=00000000&title_color=B08D57&icon_color=B08D57&text_color=8B949E" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kashyapbhesdadia&layout=compact&hide_border=true&bg_color=00000000&title_color=B08D57&text_color=8B949E" alt="Most used languages" />
-</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=kashyapbhesdadia&hide_border=true&background=00000000&ring=B08D57&fire=B08D57&currStreakLabel=B08D57&currStreakNum=8B949E&sideNums=8B949E&sideLabels=8B949E&dates=8B949E&stroke=8B949E" alt="GitHub streak" />
