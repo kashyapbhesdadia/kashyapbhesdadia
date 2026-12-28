@@ -1,8 +1,5 @@
 <h1 align="center">Kashyap Bhesdadia</h1>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=22&duration=3500&pause=1200&color=B08D57&center=true&vCenter=true&width=520&lines=Full-Stack+Development;Open-Source+Contributor;M.Sc.+Student+at+FAU+Erlangen-N%C3%BCrnberg" alt="Full-Stack Development · Open-Source Contributor · M.Sc. Student at FAU" />
-</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/kashyap-bhesdadia-65b7ab277/">LinkedIn</a>
